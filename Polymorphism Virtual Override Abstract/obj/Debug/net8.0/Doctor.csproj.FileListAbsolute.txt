@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\bin\Debug\net8.0\Doctor.exe
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\bin\Debug\net8.0\Doctor.deps.json
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\bin\Debug\net8.0\Doctor.runtimeconfig.json
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\bin\Debug\net8.0\Doctor.dll
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\bin\Debug\net8.0\Doctor.pdb
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Doctor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Doctor.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Doctor.AssemblyInfo.cs
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Doctor.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Doctor.dll
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\refint\Doctor.dll
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Doctor.pdb
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Doctor.genruntimeconfig.cache
+C:\Users\User\Desktop\Polymorphism Virtual Override Abstract\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\ref\Doctor.dll
